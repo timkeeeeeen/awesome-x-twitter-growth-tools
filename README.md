@@ -62,6 +62,7 @@ Tools that use AI to grow your X audience automatically.
 ## Audience Research
 
 - **[Audiense](https://audiense.com)** — Deep audience segmentation and persona analysis for X.
+- **[B2B Influencers](https://b2binfluencer.marketing/x-accounts/)** — Find X accounts by B2B topic and compare their follower counts.
 - **[Followerwonk](https://followerwonk.com)** — Search X bios, compare audiences, analyze followers.
 - **[SparkToro](https://sparktoro.com)** — Audience intelligence — where do your ideal followers spend time?
 
